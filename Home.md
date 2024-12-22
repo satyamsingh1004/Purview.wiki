@@ -29,3 +29,13 @@ Data classifications
 Business context
 
 The Microsoft Purview governance portal comes with existing system scan rule sets that you can select when you create a new scan rule. You can also specify a custom scan rule set.
+
+ During the configuration of a scan set, you can specify classification rules to apply during the scan that also serve as metadata. The classification rules fall under five major categories:
+Government: Attributes such as government identity cards, driver license numbers, and passport numbers.
+Financial: Attributes such as bank account numbers or credit card numbers.
+Personal: Personal information such as a person's age, date of birth, email address, and phone number.
+Security: Attributes like passwords that can be stored.
+Miscellaneous: Attributes not included in the other categories.
+
+After you register a data source, you can enrich its metadata. With proper access, you can annotate a data source by providing descriptions, ratings, tags, glossary terms, identifying experts, or other metadata for requesting data-source access. 
+
