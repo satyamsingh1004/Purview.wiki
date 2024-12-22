@@ -21,3 +21,9 @@ Microsoft Purview Data Estate Insights:
  Glossary insights
  Classification insights
  Sensitivity insights
+
+The data map is the foundational platform for Microsoft Purview. The data map consists of the following.
+Data assets
+Data lineage
+Data classifications
+Business context
