@@ -39,3 +39,6 @@ Miscellaneous: Attributes not included in the other categories.
 
 After you register a data source, you can enrich its metadata. With proper access, you can annotate a data source by providing descriptions, ratings, tags, glossary terms, identifying experts, or other metadata for requesting data-source access. 
 
+Discovering and understanding data sources and their use is the primary purpose of registering the sources.
+You can use the data catalog discovery experience to quickly find data that matches your needs.
+
