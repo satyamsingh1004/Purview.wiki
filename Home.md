@@ -27,3 +27,5 @@ Data assets
 Data lineage
 Data classifications
 Business context
+
+The Microsoft Purview governance portal comes with existing system scan rule sets that you can select when you create a new scan rule. You can also specify a custom scan rule set.
