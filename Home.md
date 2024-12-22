@@ -4,3 +4,5 @@ Features:
 * Automated data discovery.
 * Sensitive data classification.
 * End-to-end data lineage.
+
+Your data sources remain in place, but a copy of the metadata for the source is added to Microsoft Purview.
