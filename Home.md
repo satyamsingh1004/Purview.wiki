@@ -84,3 +84,7 @@ Microsoft Purview Insider Risk Management is a solution that helps minimize inte
 
 Insider risk management helps organizations to identify, investigate, and address internal risks. 
 
+Adaptive Protection in Microsoft Purview integrates Microsoft Purview Insider Risk Management with Microsoft Purview Data Loss Prevention (DLP). When Insider Risk Management identifies a user who is engaging in risky behavior, they're dynamically assigned an insider risk level. Then adaptive protection can automatically create a DLP policy to help protect the organization against the risky behavior that's associated with that insider risk level. As users insider risk levels change in insider risk management, the DLP policies applied to users can adjust.
+
+
+
