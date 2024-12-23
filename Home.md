@@ -44,3 +44,5 @@ You can use the data catalog discovery experience to quickly find data that matc
 
 Users can contribute to the catalog by tagging, documenting, and annotating data sources that have already been registered.
 
+Microsoft Purview can scan and automatically classify data in files and tables. 
+
