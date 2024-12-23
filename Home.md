@@ -80,3 +80,5 @@ All DLP monitored activities are recorded to the Microsoft 365 Audit log by defa
 
 Endpoint DLP enables you to audit and manage the many activities users take on sensitive items that are physically stored Windows 10, Windows 11, or macOS devices. 
 
+Microsoft Purview Insider Risk Management is a solution that helps minimize internal risks by enabling an organization to detect, investigate, and act on risky and malicious activities
+
