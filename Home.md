@@ -96,5 +96,18 @@ Microsoft Purview Compliance Manager that helps you automatically assess and man
 
 Compliance Manager can help you throughout your compliance journey, from taking inventory of your data protection risks to managing the complexities of implementing controls, staying current with regulations and certifications, and reporting to auditors
 
+OKRs (objectives and key results) in Microsoft Purview are trackable business objectives tied to governance domains and data products to emphasize the value of business data.
+
+### the key features of the Microsoft Purview Data Catalog:
+* Governance domains
+* Data products
+* Glossary terms
+* Critical data elements
+* OKRs
+* Data access policies
+* Search and browse
+* Health management
+* Data quality
+
 
 
