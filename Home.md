@@ -94,5 +94,7 @@ Electronic discovery, or eDiscovery, is the process of identifying and deliverin
 
 Microsoft Purview Compliance Manager that helps you automatically assess and manage compliance across your multicloud environment.
 
+Compliance Manager can help you throughout your compliance journey, from taking inventory of your data protection risks to managing the complexities of implementing controls, staying current with regulations and certifications, and reporting to auditors
+
 
 
