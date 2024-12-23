@@ -78,3 +78,5 @@ DLP policies are how you monitor the activities that users take on sensitive ite
 
 All DLP monitored activities are recorded to the Microsoft 365 Audit log by default and routed to Activity explorer. 
 
+Endpoint DLP enables you to audit and manage the many activities users take on sensitive items that are physically stored Windows 10, Windows 11, or macOS devices. 
+
