@@ -1,5 +1,9 @@
 Microsoft Purview is a unified data-governance service that helps you manage and govern your on-premises, multicloud, and software-as-a-service (SaaS) data.
 
+* Data governance solutions
+* Data security solutions
+* Data governance solutions
+
 Features:
 * Automated data discovery.
 * Sensitive data classification.
