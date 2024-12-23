@@ -62,3 +62,5 @@ Passport or identification numbers
 Bank account numbers
 Health service numbers
 
+Data classification in Microsoft Purview also supports the ability to create custom sensitive information types to address organization-specific requirements. For example, an organization may need to create sensitive information types to represent employee IDs or project numbers.
+
