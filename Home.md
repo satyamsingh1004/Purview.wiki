@@ -69,6 +69,6 @@ Also supported is exact data match (EDM) classification. EDM-based classificatio
 Trainable classifiers
 Trainable classifiers use artificial intelligence and machine learning to intelligently classify your data. They're most useful classifying data unique to an organization like specific kinds of contracts, invoices, or customer records. 
 This method of classification is more about training a classifier to identify an item based on what the item is, not by elements that are in the item (pattern matching). Two types of classifier are available:
-Pre-trained classifiers
-Custom trainable classifiers
+Pre-trained classifiers: Microsoft Purview comes with five pretrained classifiers that detect and classify things like resumes, source code, harassment, profanity, and threat (relates to committing violence or doing physical harm).
+Custom trainable classifiers: They're most useful when classifying data unique to an organization, like specific kinds of contracts, invoices, or customer records.
 
