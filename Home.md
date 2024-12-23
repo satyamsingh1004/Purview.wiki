@@ -76,3 +76,5 @@ In Microsoft Purview, you implement data loss prevention (DLP) by defining and a
 
 DLP policies are how you monitor the activities that users take on sensitive items at rest, sensitive items in transit, or sensitive items in use and take protective actions.
 
+All DLP monitored activities are recorded to the Microsoft 365 Audit log by default and routed to Activity explorer. 
+
