@@ -82,3 +82,5 @@ Endpoint DLP enables you to audit and manage the many activities users take on s
 
 Microsoft Purview Insider Risk Management is a solution that helps minimize internal risks by enabling an organization to detect, investigate, and act on risky and malicious activities
 
+Insider risk management helps organizations to identify, investigate, and address internal risks. 
+
