@@ -74,3 +74,5 @@ Custom trainable classifiers: They're most useful when classifying data unique t
 
 In Microsoft Purview, you implement data loss prevention (DLP) by defining and applying DLP policies. With a DLP policy, you can identify, monitor, and automatically protect sensitive items 
 
+DLP policies are how you monitor the activities that users take on sensitive items at rest, sensitive items in transit, or sensitive items in use and take protective actions.
+
