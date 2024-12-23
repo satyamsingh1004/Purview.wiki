@@ -42,3 +42,5 @@ After you register a data source, you can enrich its metadata. With proper acces
 Discovering and understanding data sources and their use is the primary purpose of registering the sources.
 You can use the data catalog discovery experience to quickly find data that matches your needs.
 
+Users can contribute to the catalog by tagging, documenting, and annotating data sources that have already been registered.
+
