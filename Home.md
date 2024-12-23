@@ -55,3 +55,10 @@ Microsoft Purview is a comprehensive set of integrated data security, data gover
 
  Microsoft Purview offers a comprehensive approach to data security by integrating information protection, data loss prevention, and insider risk management to enable organization to secure data across its lifecycle, wherever it lives.
 
+Microsoft Purview includes many built-in sensitive information types based on patterns that are defined by a regular expression (regex) or a function.
+Examples include:
+Credit card numbers
+Passport or identification numbers
+Bank account numbers
+Health service numbers
+
