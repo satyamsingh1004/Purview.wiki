@@ -53,3 +53,5 @@ Purview Data Source Administrator role
 
 Microsoft Purview is a comprehensive set of integrated data security, data governance, and data compliance solutions 
 
+ Microsoft Purview offers a comprehensive approach to data security by integrating information protection, data loss prevention, and insider risk management to enable organization to secure data across its lifecycle, wherever it lives.
+
