@@ -92,5 +92,7 @@ Adaptive Protection in Microsoft Purview integrates Microsoft Purview Insider Ri
 
 Electronic discovery, or eDiscovery, is the process of identifying and delivering electronic information that can be used as evidence in legal cases.
 
+Microsoft Purview Compliance Manager that helps you automatically assess and manage compliance across your multicloud environment.
+
 
 
