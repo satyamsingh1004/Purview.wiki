@@ -72,3 +72,5 @@ This method of classification is more about training a classifier to identify an
 Pre-trained classifiers: Microsoft Purview comes with five pretrained classifiers that detect and classify things like resumes, source code, harassment, profanity, and threat (relates to committing violence or doing physical harm).
 Custom trainable classifiers: They're most useful when classifying data unique to an organization, like specific kinds of contracts, invoices, or customer records.
 
+In Microsoft Purview, you implement data loss prevention (DLP) by defining and applying DLP policies. With a DLP policy, you can identify, monitor, and automatically protect sensitive items 
+
