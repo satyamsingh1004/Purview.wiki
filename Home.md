@@ -46,3 +46,10 @@ Users can contribute to the catalog by tagging, documenting, and annotating data
 
 Microsoft Purview can scan and automatically classify data in files and tables. 
 
+Permissions:
+Purview Data Reader role
+Purview Data Curator role
+Purview Data Source Administrator role
+
+Microsoft Purview is a comprehensive set of integrated data security, data governance, and data compliance solutions 
+
