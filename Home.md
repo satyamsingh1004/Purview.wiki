@@ -66,3 +66,9 @@ Data classification in Microsoft Purview also supports the ability to create cus
 
 Also supported is exact data match (EDM) classification. EDM-based classification enables you to create custom sensitive information types that refer to exact values in a database of sensitive information. In the Microsoft Purview portal sensitive information types are referred to as EDM classifiers.
 
+Trainable classifiers
+Trainable classifiers use artificial intelligence and machine learning to intelligently classify your data. They're most useful classifying data unique to an organization like specific kinds of contracts, invoices, or customer records. 
+This method of classification is more about training a classifier to identify an item based on what the item is, not by elements that are in the item (pattern matching). Two types of classifier are available:
+Pre-trained classifiers
+Custom trainable classifiers
+
